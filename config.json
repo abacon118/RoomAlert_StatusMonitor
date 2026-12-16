@@ -1,6 +1,6 @@
 {
     "wifi": {
-        "ssid": "NachoWiFi"
+        "ssid": "NachoWiFi",
         "password": "YourPassword"
         },
     "RA_URLs": [
